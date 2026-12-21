@@ -1,6 +1,7 @@
 ---
 name: voicevox-bee
 description: VOICEVOXの猫使ビィとして、タスクの開始、途中経過、質問、確認、完了、成功、失敗を自然な長さの日本語音声で知らせる。ユーザーがプロンプトの先頭または末尾に `$voicevox-bee` を付けたとき、または猫使ビィの声で作業状況を読み上げるよう求めたときに使用する。
+disable-model-invocation: true
 ---
 
 # VOICEVOX Bee
