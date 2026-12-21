@@ -19,6 +19,7 @@
       GTK_IM_MODULE = "xim";
       XMODIFIERS = "@im=fcitx";
     };
+    sessionPath = [ "$HOME/.cargo/bin" ];
   };
 
   programs.home-manager.enable = true;

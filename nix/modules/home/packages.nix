@@ -27,8 +27,6 @@
     uv
     nodejs_24
     bun
-    rustc
-    cargo
 
     # Neovim deps
     gcc
