@@ -37,7 +37,7 @@ Put every piece of data and complexity where it belongs.
 - **Distinct layers**: adjacent layers should not expose nearly the same interface.
 - **Define errors out of existence**: make special cases normal behavior where possible.
 - **Abstract only for real variation**: no interfaces or extension points for imagined cases.
-- **Compare candidates**: never settle a name or location without comparing several candidates.
+- **Compare candidates**: never settle a name or location without comparing candidates through the `kentou` skill.
 
 ## Pulling complexity downwards
 
@@ -60,7 +60,7 @@ The procedure has six stages:
 
 - The first pass (stages 3-4) is a draft: it captures how data and operations relate and outlines names, locations, and responsibilities.
 - The second pass (stages 5-6) decides the actual placement and grouping. Placing operations exposes misplaced data, which a single pass cannot catch.
-- In stages 3-6, list several candidates for every name and location, compare them, and choose one with reasons.
+- In stages 3-6, choose every name and location through the `kentou` skill.
 
 ### 1. Understand the codebase and domain
 
@@ -119,7 +119,7 @@ Purpose: fix where each operation lives, following from the final data structure
 - A caller must be able to use each interface correctly without knowing the implementation.
 - Reduce parameters and flags by pulling decisions into the module.
 - Keep queries and state changes easy to tell apart.
-- Design it twice: compare with one meaningfully different alternative on simplicity, leakage, and resilience to change.
+- Design it more than once: compare meaningfully different interfaces through the `kentou` skill, judging simplicity, leakage, and resilience to change.
 
 ## Red flags
 
