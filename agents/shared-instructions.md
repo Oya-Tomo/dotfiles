@@ -7,7 +7,7 @@
 - Keep changes within the requested scope and preserve unrelated worktree changes.
 - Prioritize code quality over minimizing the size of a change.
 - Evaluate affected code in the context of the codebase as a whole. Make cohesive changes that fit and preserve or improve its architecture and logic.
-- Patchwork fixes are strictly prohibited. Never stack ad hoc patches, special cases, or workarounds that mask underlying architectural or logical problems; address the root cause with a coherent solution.
+- Patchwork fixes are strictly prohibited. Never stack ad hoc patches, special cases, or workarounds that mask underlying architectural or logical problems; address the root cause with a coherent solution. Whenever one or more problems surface during any work, load the `broader` skill and follow it before fixing anything.
 - Always optimize for the best overall result within scope, with attention to readability, maintainability, extensibility, logical soundness, and simplicity. Keep the resulting implementation concise.
 - Validate changes in proportion to their risk and report any remaining limitations.
 
