@@ -13,7 +13,13 @@
     difftastic
     ast-grep
     tokei
-    vale
+    (runCommand "vale-3.33.1" { } ''
+      mkdir -p $out/bin
+      tar -xzf ${fetchurl {
+        url = "https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Linux_64-bit.tar.gz";
+        sha256 = "72ea3b5b3fd73a06c036e30327feba0d0f90b76bb0921164be389f3feeea6bf1";
+      }} -C $out/bin vale
+    '')
     dust
     hyperfine
     gh
