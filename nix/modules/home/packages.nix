@@ -13,6 +13,7 @@
     difftastic
     ast-grep
     tokei
+    vale
     dust
     hyperfine
     gh
