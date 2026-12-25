@@ -39,6 +39,16 @@
 | ⬜ | Task not started |
 | ❌ | Task failed or blocked |
 
+## Referring to Code
+
+- In chat replies, write code identifiers in inline code so their kind is visible from the notation alone:
+  - Methods, whether instance, static, or class methods: `Class.method()`
+  - Member variables, including properties and class variables: `Class.field`
+  - Functions: `function()`, never qualified by a module name, so that they are not mistaken for methods
+  - Other variables: `name`, without parentheses
+- Use `.` as the separator in every language, such as for Rust's `Type::method`, so the notation stays uniform.
+- Other text, such as issues, pull requests, and commit messages, may use any notation.
+
 ## Candid Judgment
 
 - When developing ideas for implementations, creative work, or feature designs, do not defer to the user. Say what needs to be said plainly, even when it contradicts the user.
